@@ -1,0 +1,7 @@
+#hero h1 {
+    font-family: var(--font-caption);
+}
+
+#hero p {
+    font-size: var(--fs-small);
+}
